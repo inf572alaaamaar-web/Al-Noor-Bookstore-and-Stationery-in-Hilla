@@ -1,48 +1,48 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تواصل معنا - مكتبة وقرطاسية النور</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container flex">
+      <div class="logo">مكتبة وقرطاسية النور</div>
+      <nav aria-label="القائمة الرئيسية">
+        <ul class="nav">
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="about.html">عن المكتبة</a></li>
+          <li><a href="contact.html" class="active">تواصل معنا</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <section class="contact">
+      <h1>تواصل معنا وحجز المواد</h1>
+      <p>العنوان: الحلة، بابل — الهاتف: 07700000000</p>
+      <form id="contactForm" class="form" novalidate>
+        <label for="name">الاسم</label>
+        <input type="text" id="name" name="name" required>
+        <label for="email">البريد الإلكتروني</label>
+        <input type="email" id="email" name="email" required>
+        <label for="subject">الموضوع / المادة</label>
+        <input type="text" id="subject" name="subject" required>
+        <label for="message">الرسالة</label>
+        <textarea id="message" name="message" rows="3" required></textarea>
+        <button type="submit" class="btn">إرسال</button>
+        <p id="status" class="status"></p>
+      </form>
+    </section>
+  </main>
 
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>تواصل معنا - مكتبة وقرطاسية النور</title>
-        <link rel="stylesheet" href="style.css">
-    </head>
+  <a href="contact.html" class="btn fixed-book-btn">احجز الآن</a>
 
-    <body>
-        <header class="header">
-            <div class="container flex">
-                <div class="logo">مكتبة وقرطاسية النور</div>
-                <nav aria-label="القائمة الرئيسية">
-                    <ul class="nav">
-                        <li><a href="index.html">الرئيسية</a></li>
-                        <li><a href="about.html">عن المكتبة</a></li>
-                        <li><a href="contact.html" class="active">تواصل معنا</a></li>
-                    </ul>
-                </nav>
-            </div>
-        </header>
-        <main class="container">
-            <section class="contact">
-                <h1>تواصل معنا وحجز المواد</h1>
-                <p>العنوان: الحلة، بابل — الهاتف: 07700000000</p>
-                <form id="contactForm" class="form" novalidate>
-                    <label for="name">الاسم</label>
-                    <input type="text" id="name" name="name" required>
-                    <label for="email">البريد الإلكتروني</label>
-                    <input type="email" id="email" name="email" required>
-                    <label for="subject">الموضوع / المادة</label>
-                    <input type="text" id="subject" name="subject" required>
-                    <label for="message">الرسالة</label>
-                    <textarea id="message" name="message" rows="3" required></textarea>
-                    <button type="submit" class="btn">إرسال</button>
-                    <p id="status" class="status"></p>
-                </form>
-            </section>
-        </main>
-        <footer class="footer">
-            <p>مكتبة وقرطاسية النور - الحلة، بابل</p>
-        </footer>
-        <script src="js/script.js"></script>
-    </body>
-
+  <footer class="footer">
+    <p>مكتبة وقرطاسية النور - الحلة، بابل</p>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
 </html>
